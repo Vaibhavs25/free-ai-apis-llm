@@ -1,6 +1,6 @@
 {
   "source": "https://openrouter.ai/api/v1/models",
-  "generated_at": "2026-11-30T15:26:41Z",
+  "generated_at": "2026-12-01T22:37:53Z",
   "count": 13,
   "models": [
     {
@@ -27,7 +27,7 @@
         "max_completion_tokens": 921600,
         "is_moderated": false
       },
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-01"
     },
     {
       "id": "openrouter/free",
@@ -54,7 +54,7 @@
         "max_completion_tokens": null,
         "is_moderated": false
       },
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-01"
     },
     {
       "id": "google/gemma-4-26b-a4b-it:free",
@@ -82,7 +82,7 @@
         "max_completion_tokens": 32768,
         "is_moderated": false
       },
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-01"
     },
     {
       "id": "google/gemma-4-31b-it:free",
@@ -110,7 +110,7 @@
         "max_completion_tokens": 32768,
         "is_moderated": false
       },
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-01"
     },
     {
       "id": "google/lyria-3-clip-preview",
@@ -138,7 +138,7 @@
         "max_completion_tokens": 65536,
         "is_moderated": false
       },
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-01"
     },
     {
       "id": "google/lyria-3-pro-preview",
@@ -166,7 +166,7 @@
         "max_completion_tokens": 65536,
         "is_moderated": false
       },
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-01"
     },
     {
       "id": "liquid/lfm-3-1.7b:free",
@@ -192,7 +192,7 @@
         "max_completion_tokens": 8192,
         "is_moderated": false
       },
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-01"
     },
     {
       "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
@@ -221,7 +221,7 @@
         "max_completion_tokens": 65536,
         "is_moderated": false
       },
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-01"
     },
     {
       "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -247,7 +247,7 @@
         "max_completion_tokens": 65536,
         "is_moderated": false
       },
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-01"
     },
     {
       "id": "nvidia/nemotron-3.5-lightning:free",
@@ -273,7 +273,7 @@
         "max_completion_tokens": 65536,
         "is_moderated": false
       },
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-01"
     },
     {
       "id": "nvidia/nemotron-3.5-super-vl:free",
@@ -301,34 +301,7 @@
         "max_completion_tokens": 131072,
         "is_moderated": false
       },
-      "last_seen": "2026-11-30"
-    },
-    {
-      "id": "particle-ai/particle-1:free",
-      "name": "Particle AI: Particle-1 (free)",
-      "context_length": 1048576,
-      "architecture": {
-        "modality": "text+image->text",
-        "input_modalities": [
-          "text",
-          "image"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0",
-        "completion": "0"
-      },
-      "top_provider": {
-        "context_length": 1048576,
-        "max_completion_tokens": 943718,
-        "is_moderated": false
-      },
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-01"
     },
     {
       "id": "recursive/flint-v1.0:free",
@@ -354,7 +327,33 @@
         "max_completion_tokens": 235929,
         "is_moderated": false
       },
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-01"
+    },
+    {
+      "id": "scaledown/toolcall:free",
+      "name": "ScaleDown: Toolcall (free)",
+      "context_length": 1000000,
+      "architecture": {
+        "modality": "text->text",
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      },
+      "top_provider": {
+        "context_length": 1000000,
+        "max_completion_tokens": 900000,
+        "is_moderated": false
+      },
+      "last_seen": "2026-12-01"
     }
   ]
 }
