@@ -1,7 +1,7 @@
 {
   "source": "https://openrouter.ai/api/v1/models",
-  "generated_at": "2026-12-13T19:04:03Z",
-  "count": 14,
+  "generated_at": "2026-12-14T20:52:40Z",
+  "count": 16,
   "models": [
     {
       "id": "openrouter/free",
@@ -28,7 +28,7 @@
         "max_completion_tokens": null,
         "is_moderated": false
       },
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "google/gemma-4-26b-a4b-it:free",
@@ -56,7 +56,7 @@
         "max_completion_tokens": 32768,
         "is_moderated": false
       },
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "google/gemma-4-31b-it:free",
@@ -84,7 +84,7 @@
         "max_completion_tokens": 32768,
         "is_moderated": false
       },
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "google/lyria-3-clip-preview",
@@ -112,7 +112,7 @@
         "max_completion_tokens": 65536,
         "is_moderated": false
       },
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "google/lyria-3-pro-preview",
@@ -140,7 +140,7 @@
         "max_completion_tokens": 65536,
         "is_moderated": false
       },
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "liquid/lfm-3-1.7b:free",
@@ -166,7 +166,7 @@
         "max_completion_tokens": 8192,
         "is_moderated": false
       },
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "meta/muse-ember-1.1:free",
@@ -196,7 +196,7 @@
         "max_completion_tokens": 524288,
         "is_moderated": false
       },
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
@@ -225,7 +225,7 @@
         "max_completion_tokens": 65536,
         "is_moderated": false
       },
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -251,7 +251,7 @@
         "max_completion_tokens": 65536,
         "is_moderated": false
       },
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "nvidia/nemotron-3.5-lightning:free",
@@ -277,7 +277,7 @@
         "max_completion_tokens": 65536,
         "is_moderated": false
       },
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "nvidia/nemotron-3.5-super-vl:free",
@@ -305,7 +305,7 @@
         "max_completion_tokens": 131072,
         "is_moderated": false
       },
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "recursive/flint-v1.1:free",
@@ -331,7 +331,7 @@
         "max_completion_tokens": 235929,
         "is_moderated": false
       },
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "~recursive/flint-latest:free",
@@ -357,7 +357,7 @@
         "max_completion_tokens": 235929,
         "is_moderated": false
       },
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "scaledown/toolcall:free",
@@ -383,7 +383,59 @@
         "max_completion_tokens": 900000,
         "is_moderated": false
       },
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
+    },
+    {
+      "id": "z-ai/glm-5.3:free",
+      "name": "Z.ai: GLM 5.3 (free)",
+      "context_length": 1048576,
+      "architecture": {
+        "modality": "text->text",
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      },
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 943718,
+        "is_moderated": false
+      },
+      "last_seen": "2026-12-14"
+    },
+    {
+      "id": "~z-ai/glm-latest:free",
+      "name": "Z.ai: GLM Latest (free)",
+      "context_length": 1048576,
+      "architecture": {
+        "modality": "text->text",
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Router",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      },
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 943718,
+        "is_moderated": false
+      },
+      "last_seen": "2026-12-14"
     }
   ]
 }
