@@ -1,6 +1,6 @@
 {
   "source": "https://openrouter.ai/api/v1/models",
-  "generated_at": "2026-12-16T00:21:38Z",
+  "generated_at": "2026-12-16T15:23:07Z",
   "count": 17,
   "models": [
     {
@@ -145,6 +145,35 @@
       "last_seen": "2026-12-16"
     },
     {
+      "id": "google/lyria-4",
+      "name": "Google: Lyria 4",
+      "context_length": 1048576,
+      "architecture": {
+        "modality": "text+audio->text+audio",
+        "input_modalities": [
+          "text",
+          "audio"
+        ],
+        "output_modalities": [
+          "text",
+          "audio"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0",
+        "completion": "0",
+        "request": "0.1"
+      },
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 65536,
+        "is_moderated": false
+      },
+      "last_seen": "2026-12-16"
+    },
+    {
       "id": "liquid/lfm-3-1.7b:free",
       "name": "LiquidAI: LFM3-1.7B (free)",
       "context_length": 262144,
@@ -166,36 +195,6 @@
       "top_provider": {
         "context_length": 262144,
         "max_completion_tokens": 8192,
-        "is_moderated": false
-      },
-      "last_seen": "2026-12-16"
-    },
-    {
-      "id": "meta/muse-ember-1.1:free",
-      "name": "Meta: Muse Ember 1.1 (free)",
-      "context_length": 1048576,
-      "architecture": {
-        "modality": "text+image+file+audio+video->text",
-        "input_modalities": [
-          "text",
-          "image",
-          "video",
-          "file",
-          "audio"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0",
-        "completion": "0"
-      },
-      "top_provider": {
-        "context_length": 1048576,
-        "max_completion_tokens": 524288,
         "is_moderated": false
       },
       "last_seen": "2026-12-16"
