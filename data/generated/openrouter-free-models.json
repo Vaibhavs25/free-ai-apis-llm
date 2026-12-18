@@ -1,6 +1,6 @@
 {
   "source": "https://openrouter.ai/api/v1/models",
-  "generated_at": "2026-12-17T10:57:33Z",
+  "generated_at": "2026-12-18T10:32:39Z",
   "count": 17,
   "models": [
     {
@@ -28,7 +28,7 @@
         "max_completion_tokens": null,
         "is_moderated": false
       },
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "id": "google/gemma-4-26b-a4b-it:free",
@@ -56,7 +56,7 @@
         "max_completion_tokens": 32768,
         "is_moderated": false
       },
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "id": "google/gemma-4-31b-it:free",
@@ -84,7 +84,7 @@
         "max_completion_tokens": 32768,
         "is_moderated": false
       },
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "id": "google/lyria-3-clip-preview",
@@ -113,7 +113,7 @@
         "max_completion_tokens": 65536,
         "is_moderated": false
       },
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "id": "google/lyria-3-pro-preview",
@@ -142,7 +142,7 @@
         "max_completion_tokens": 65536,
         "is_moderated": false
       },
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "id": "google/lyria-4",
@@ -171,7 +171,7 @@
         "max_completion_tokens": 65536,
         "is_moderated": false
       },
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "id": "liquid/lfm-3-1.7b:free",
@@ -197,7 +197,7 @@
         "max_completion_tokens": 8192,
         "is_moderated": false
       },
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
@@ -226,7 +226,7 @@
         "max_completion_tokens": 65536,
         "is_moderated": false
       },
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -252,7 +252,7 @@
         "max_completion_tokens": 65536,
         "is_moderated": false
       },
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "id": "nvidia/nemotron-3.5-lightning:free",
@@ -278,7 +278,7 @@
         "max_completion_tokens": 65536,
         "is_moderated": false
       },
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "id": "nvidia/nemotron-3.5-super-vl:free",
@@ -306,7 +306,7 @@
         "max_completion_tokens": 131072,
         "is_moderated": false
       },
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "id": "recursive/flint-v1.1:free",
@@ -332,7 +332,7 @@
         "max_completion_tokens": 235929,
         "is_moderated": false
       },
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "id": "~recursive/flint-latest:free",
@@ -358,7 +358,7 @@
         "max_completion_tokens": 235929,
         "is_moderated": false
       },
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "id": "scaledown/toolcall:free",
@@ -384,7 +384,7 @@
         "max_completion_tokens": 900000,
         "is_moderated": false
       },
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "id": "scaledown/toolcall-fast:free",
@@ -410,7 +410,7 @@
         "max_completion_tokens": 90000,
         "is_moderated": false
       },
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "id": "z-ai/glm-5.3:free",
@@ -436,7 +436,7 @@
         "max_completion_tokens": 943718,
         "is_moderated": false
       },
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "id": "~z-ai/glm-latest:free",
@@ -462,7 +462,7 @@
         "max_completion_tokens": 943718,
         "is_moderated": false
       },
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     }
   ]
 }
